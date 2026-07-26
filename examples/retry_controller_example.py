@@ -249,6 +249,8 @@ def example_thread_safety():
     import threading
     import random
     
+import utils.transport
+import utils.session
     # Single controller shared across threads (safe!)
     controller = RetryController(max_retries=2, initial_delay=0.2)
     
